@@ -16,7 +16,7 @@
 
   "host_permissions": [
     "*://www.youtube.com/*",
-    "*://www.m.youtube.com/*"
+    "*://m.youtube.com/*"
   ],
 
   "action": {
@@ -40,7 +40,9 @@
 
   "content_scripts": [
     {
-      "matches": ["*://www.youtube.com/*"],
+      "matches": [
+	"*://www.youtube.com/*",
+	"*://m.youtube.com/*"],
       "js": ["unhook.js"]
     }
   ],
